@@ -1,4 +1,4 @@
-# kern
+# KernMono
 An open-source monospace font
 
 Warning! : This project does not aim to have any improvements
